@@ -565,9 +565,9 @@ dependencies = [
 
 [[package]]
 name = "qualname"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5b7e17688d7e871b907a1d869d01a72e13da2f235e47edd88e003610f26ec7a8"
+checksum = "28e26dae27d99798c18cdc1805d2378d86d2058061f6dfcb9e3109a6e529b585"
 
 [[package]]
 name = "quote"
@@ -1117,9 +1117,9 @@ dependencies = [
 
 [[package]]
 name = "xrust"
-version = "2.4.0"
+version = "2.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a0e34262700adbb9a5e3c25911572e557925d49db94675f5dbc9c028ee4377a0"
+checksum = "0da5794a297ebeb8be69ce6ed83f4afe8285c30b0140196479f2a8a26cda074b"
 dependencies = [
  "chrono",
  "english-numbers",
@@ -1139,7 +1139,7 @@ dependencies = [
 
 [[package]]
 name = "xrust-md"
-version = "0.2.4"
+version = "0.2.5"
 dependencies = [
  "qualname",
  "xrust",
